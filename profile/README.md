@@ -41,7 +41,7 @@ Same paths, fields, answers and error codes. See the [migration guide](https://s
 
 ### Built for AI agents
 
-- **MCP server** at `https://api.solvecha.com/mcp` for Claude, Cursor, OpenClaw and Hermes Agent
+- **MCP server** at `https://api.solvecha.com/mcp` for Claude, Cursor, Codex, VS Code, OpenClaw and Hermes Agent: [solvecha-mcp](https://github.com/Solvecha/solvecha-mcp)
 
   [![Solvecha MCP connector](https://glama.ai/mcp/connectors/com.solvecha/solvecha/badges/score.svg)](https://glama.ai/mcp/connectors/com.solvecha/solvecha)
 - **Agent skills** and **Python tools** for LangChain, CrewAI, LlamaIndex, OpenAI Agents and Browser Use: [solvecha-skills](https://github.com/Solvecha/solvecha-skills)
@@ -52,7 +52,8 @@ Same paths, fields, answers and error codes. See the [migration guide](https://s
 
 | Repository | What |
 |---|---|
-| [solvecha-skills](https://github.com/Solvecha/solvecha-skills) | Agent skill, MCP setup and Python tools for AI frameworks |
+| [solvecha-mcp](https://github.com/Solvecha/solvecha-mcp) | Captcha solver MCP server: setup for each client and the tool list |
+| [solvecha-skills](https://github.com/Solvecha/solvecha-skills) | Agent skill and Python tools for AI frameworks |
 | [solvecha-extension](https://github.com/Solvecha/solvecha-extension) | Browser extension builds (Chrome, Chromium) |
 | [solvecha-playwright-example](https://github.com/Solvecha/solvecha-playwright-example) | Playwright (Node.js, Python), Puppeteer and Selenium examples |
 | [nopecha-to-solvecha](https://github.com/Solvecha/nopecha-to-solvecha) | Switch from NopeCHA or CapSolver packages by changing one setting |
