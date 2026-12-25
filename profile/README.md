@@ -14,6 +14,8 @@
   <a href="https://solvecha.com/docs?utm_source=github&utm_medium=profile&utm_campaign=solvecha-org">Docs</a> ·
   <a href="https://solvecha.com/pricing?utm_source=github&utm_medium=profile&utm_campaign=solvecha-org">Pricing</a> ·
   <a href="https://solvecha.com/ai-agents?utm_source=github&utm_medium=profile&utm_campaign=solvecha-org">AI agents</a> ·
+  <a href="https://chromewebstore.google.com/detail/solvecha/nanhlnpggjipehifcaecgifkaicdoojp?utm_source=github-profile&utm_medium=readme">Chrome Web Store</a> ·
+  <a href="https://addons.mozilla.org/firefox/addon/solvecha/?utm_source=github-profile&utm_medium=readme">Firefox</a> ·
   <a href="https://solvecha.com/llms.txt">llms.txt</a>
 </p>
 
@@ -45,7 +47,7 @@ Same paths, fields, answers and error codes. See the [migration guide](https://s
 
   [![Solvecha MCP connector](https://glama.ai/mcp/connectors/com.solvecha/solvecha/badges/score.svg)](https://glama.ai/mcp/connectors/com.solvecha/solvecha)
 - **Agent skills** and **Python tools** for LangChain, CrewAI, LlamaIndex, OpenAI Agents and Browser Use: [solvecha-skills](https://github.com/Solvecha/solvecha-skills)
-- **Browser extension** for Chrome, Playwright, Puppeteer and Selenium: [download](https://solvecha.com/extension?utm_source=github&utm_medium=profile&utm_campaign=solvecha-org), with a runnable [Playwright example](https://github.com/Solvecha/solvecha-playwright-example)
+- **Browser extension:** [Chrome Web Store](https://chromewebstore.google.com/detail/solvecha/nanhlnpggjipehifcaecgifkaicdoojp?utm_source=github-profile&utm_medium=readme) · [Firefox](https://addons.mozilla.org/firefox/addon/solvecha/?utm_source=github-profile&utm_medium=readme) · [zip download](https://solvecha.com/extension?utm_source=github&utm_medium=profile&utm_campaign=solvecha-org) for Playwright, Puppeteer and Selenium, with a runnable [Playwright example](https://github.com/Solvecha/solvecha-playwright-example)
 - **Install the skill:** `npx skills add Solvecha/solvecha-skills`, or for Hermes Agent `hermes skills tap add Solvecha/solvecha-skills` and `hermes skills install solvecha`
 
 ### Repositories
