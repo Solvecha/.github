@@ -19,6 +19,8 @@
   <a href="https://solvecha.com/llms.txt">llms.txt</a>
 </p>
 
+Solvecha is a NopeCHA alternative for picture captchas. The API keeps NopeCHA's recognition paths, fields and error codes. The browser extension for Chrome and Firefox solves reCAPTCHA v2 image challenges. You can use it from Python, Node.js, curl or an AI agent (MCP). The free tier has 100 solves a day after you confirm your e-mail address (20 before), no card. It is made for testing, QA, accessibility, research and automation of your own or permitted workflows.
+
 ---
 
 ### What it does
@@ -30,7 +32,10 @@ Send the pictures of a captcha, get back the answer: which tiles to click, which
 | **reCAPTCHA v2 image grids** | 3x3, 4x4 and dynamic 1x1 tiles |
 | **Text captchas** | distorted letters and digits |
 | **GeeTest slider** and **FunCAPTCHA** | positions and tile picks |
+| **AWS WAF picture puzzles** | nine pictures, one instruction |
 | **Accuracy** | 99.7 % of reCAPTCHAs solved within 3 tries ([how we measured](https://solvecha.com/compare?utm_source=github&utm_medium=profile&utm_campaign=solvecha-org)) |
+
+**What it does not do:** Solvecha returns picture answers, not tokens. It does not solve reCAPTCHA v3, Cloudflare Turnstile or hCaptcha.
 
 ### Switch from NopeCHA in one line
 
@@ -64,7 +69,7 @@ Same paths, fields, answers and error codes. See the [migration guide](https://s
 
 | Plan | Price |
 |---|---|
-| Free | 100 solves per day, no card |
+| Free | 100 solves per day after e-mail confirmation (20 before), no card |
 | Pay per use | $0.10 per 1,000 successful solves, top up any amount from $5 |
 | Monthly | from $2.49 per month for 2,000 solves per day |
 
